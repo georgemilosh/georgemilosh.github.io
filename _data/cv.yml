@@ -25,6 +25,11 @@ cv:
           - '<a href="https://github.com/georgemilosh/3DMHD-Corona">GitHub repo</a> of the project with the uploaded thesis'
 
     Activity:
+      - company: National Research Council of Italy (CNR), Rome
+        position: 'Organizer of <a href="https://asap-space.eu/celeste">CELESTE: Computing, Embedded systems, machine Learning and simulation for Exploration of Space plasmas and space weaThEr</a>'
+        start_date: "2027"
+        end_date: "2027"
+
       - company: AGU
         position: 'Associate Editor of <a href="https://agupubs.onlinelibrary.wiley.com/hub/journal/29935210/editorial-board">JGR Machine Learning and Computation</a>'
         start_date: "2025"

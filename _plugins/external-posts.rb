@@ -66,12 +66,15 @@ module ExternalPosts
       doc = Jekyll::Document.new(
         path, { :site => site, :collection => site.collections['posts'] }
       )
+      doc.data['layout'] = 'post'
       doc.data['external_source'] = source_name
       doc.data['title'] = content[:title]
       doc.data['feed_content'] = content[:content]
       doc.data['description'] = content[:summary]
       doc.data['date'] = content[:published]
       doc.data['redirect'] = url
+      doc.data['sitemap'] = false
+      doc.data['noindex'] = true
       
       # Apply default categories and tags from source configuration
       if src['categories'] && src['categories'].is_a?(Array) && !src['categories'].empty?

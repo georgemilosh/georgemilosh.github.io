@@ -38,7 +38,13 @@
             {% if item.inline %}
               <p class="news-card-text">{{ item.content | remove: '<p>' | remove: '</p>' | emojify }}</p>
             {% else %}
-              <a class="news-card-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+              {% if item.redirect == blank %}
+                <a class="news-card-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+              {% elsif item.redirect contains '://' %}
+                <a class="news-card-title" href="{{ item.redirect }}" target="_blank">{{ item.title }}</a>
+              {% else %}
+                <a class="news-card-title" href="{{ item.redirect | relative_url }}">{{ item.title }}</a>
+              {% endif %}
               {% assign plain = item.content | strip_html | strip_newlines | truncate: 120 %}
               {% if plain != blank %}
                 <p class="news-card-text">{{ plain }}</p>
