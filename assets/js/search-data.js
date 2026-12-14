@@ -232,6 +232,16 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_ASAP_summer_school_2026/";
+            },},{id: "news-celeste-asap-final-conference-on-ai-amp-computing-for-space-plasmas-rome-1-2-march-2027",
+          title: 'CELESTE: ASAP Final Conference on AI &amp;amp; Computing for Space Plasmas (Rome, 1–2...',
+          description: "Organizing CELESTE, the final conference of the EU-funded ASAP project, held on 1–2 March 2027 at CNR in Rome and online.",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_CELESTE_2027/";
+            },},{id: "news-funded-phd-position-turbulence-magnetic-reconnection-amp-plasma-heating-erc-d-surge",
+          title: 'Funded PhD Position: Turbulence, Magnetic Reconnection &amp;amp; Plasma Heating (ERC D-SURGE)',
+          description: "Fully funded 4-year PhD studentship (UK &amp; International) at Northumbria University within the ERC Starting Grant D-SURGE. Deadline 1 February 2027.",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_DSURGE_PhD/";
             },},{id: "projects-turbulence-in-plasmas",
           title: 'Turbulence in Plasmas',
           description: "Inverse cascade in gyrofluids",
